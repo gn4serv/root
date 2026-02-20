@@ -1,6 +1,6 @@
 #!/bin/bash
 
-# SAS4 Block External Connection
+# Block External Connection
 # Blocks communication with the vendor update server (51.159.23.43)
 # -----------------------------
 
